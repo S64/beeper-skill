@@ -1,0 +1,5 @@
+name: "beeper"
+title: "Beeper 連携"
+description: "エージェントが、公式 beeper/cli とヘッドレス Beeper Server を使って利用者の Beeper（Automattic）アカウントと連携するためのスキル。導入、修復、状態確認、更新、基本操作の時に使う。公式ドキュメントを正本とし、環境ごとの分岐と差分、基本操作の種類と前提だけを記述する。日常運用の判断は扱わない。"
+category: "Work and knowledge"
+include_in_prompt: false
